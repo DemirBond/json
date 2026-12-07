@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVDevaluator | Clinical Decision Support and EMR with Context-Reasoning AI | CV Medical Software</title>
+    <meta name="description" content="CVDevaluator is clinical decision support that also serves as an EMR, powered by context-reasoning AI and a deterministic, clinician-coded guideline logic engine. Patient-specific cardiovascular decision support, agentic text and voice documentation, and ICD-10/HCC coding with MEAT. Peer-reviewed in the Journal of Cardiac Failure and the Journal of Clinical Lipidology.">
+    <link rel="canonical" href="https://www.cvmedicalsoftware.com/">
+    <meta name="theme-color" content="#AC1F2D">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CV Medical Software">
+    <meta property="og:title" content="CVDevaluator: clinical decision support that also serves as your EMR, powered by context-reasoning AI">
+    <meta property="og:description" content="Deterministic guideline logic + context-engineered AI. Patient-specific decision support, agentic documentation and HCC coding with MEAT. Peer-reviewed.">
+    <meta property="og:url" content="https://www.cvmedicalsoftware.com/">
+    <!-- TODO (pending from Demir): replace with a dedicated 1200x630 static/og-image.png -->
+    <meta property="og:image" content="https://www.cvmedicalsoftware.com/static/slider2.jpg?v=20261125">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@cvmedsoftware">
+
+    <link rel="icon" type="image/png" href="static/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+    <link rel="preload" as="image" href="static/slider1.jpg?v=20261125">
+    <link rel="stylesheet" href="style.css?v=20261125">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "CV Medical Software",
+          "url": "https://www.cvmedicalsoftware.com/",
+          "logo": "https://www.cvmedicalsoftware.com/static/logo.png",
+          "email": "info@cvmedicalsoftware.com",
+          "telephone": "+1-404-819-2784",
+          "sameAs": [
+            "https://www.facebook.com/cvmedicalsoftware",
+            "https://www.linkedin.com/company/cv-medical-software",
+            "https://www.twitter.com/cvmedsoftware"
+          ]
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "CVDevaluator",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "Web, iOS, Android",
+          "description": "Clinical decision support for cardiovascular and chronic disease: a deterministic guideline logic engine with context-engineered AI, agentic documentation and ICD-10/HCC coding with MEAT.",
+          "publisher": { "@type": "Organization", "name": "CV Medical Software" }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Icon sprite -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+        <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5V14h2.7v8z"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.54h.05c.53-1 1.830-1.84 3.65-1.84 3.9 0 4.5 2.4 4.5 5.6V21h-4v-5.2c0-1.3-.02-2.9-1.8-2.9s-2.1 1.36-2.1 2.8V21h-4z"/></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.970 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></symbol>
+        <symbol id="i-stetho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h4M7 13h10M7 17h6M15 9h2"/></symbol>
+        <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L19 7"/></symbol>
+        <symbol id="i-x-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></symbol>
+        <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><rect x="10" y="10" width="4" height="4"/></symbol>
+        <symbol id="i-branch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 7.2v9.6M6 12h4a4 4 0 0 0 4-4V8M15.8 12H14"/></symbol>
+        <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+        <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 2h6v4H9zM9 12l2 2 4-4M9 18h6"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/><path d="M3.5 12h4l1.5-3 3 6 1.5-3h7"/></symbol>
+    </svg>
+
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header id="main-header" class="site-header">
+        <div id="top-header">
+            <div class="container top-header-container">
+                <div class="top-left">
+                    <a href="mailto:info@cvmedicalsoftware.com" class="social-icon" aria-label="Email info@cvmedicalsoftware.com"><svg class="icon"><use href="#i-mail"/></svg><span class="top-email">info@cvmedicalsoftware.com</span></a>
+                    <a href="https://www.facebook.com/cvmedicalsoftware" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon"><svg class="icon"><use href="#i-facebook"/></svg></a>
+                    <a href="https://www.linkedin.com/company/cv-medical-software" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+                    <a href="https://www.twitter.com/cvmedsoftware" target="_blank" rel="noopener" aria-label="X" class="social-icon"><svg class="icon"><use href="#i-x"/></svg></a>
+                </div>
+                <div class="top-right">
+                    <a href="https://cvdevaluator.net/login" class="login-link">Log In</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-bar">
+            <nav class="container" aria-label="Main">
+                <a href="#home" class="logo"><img src="static/logo.png" alt="CV Medical Software" class="logo-icon" width="180" height="48"></a>
+                <button type="button" class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#app-slides">Features</a></li>
+                    <li><a href="#engine">Logic Engine</a></li>
+                    <li><a href="#grounded">Grounded AI</a></li>
+                    <li><a href="#documentation">Documentation</a></li>
+                    <li><a href="#articles">Publications</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li class="nav-cta-item"><a href="#contact" class="nav-cta">Request a Demo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+        <video autoplay muted loop playsinline preload="metadata" poster="static/homepage.jpg" id="hero-video" aria-hidden="true" tabindex="-1">
+            <source src="static/homepage.mp4" type="video/mp4">
+        </video>
+        <div class="container">
+            <div class="hero-content">
+                <img src="static/cvd-evaluator-white.png" alt="CVDevaluator" class="hero-logo">
+                <p class="hero-eyebrow">For cardiovascular and chronic disease care</p>
+                <h1>Clinical decision support that also serves as your EMR, powered by context-reasoning AI</h1>
+                <p class="hero-sub">CVDevaluator evaluates every patient against current cardiovascular guidelines, then writes the note, codes the visit with ICD-10 and HCC with MEAT, and drafts precertification and medical necessity documents. Its AI reasons from the patient's full clinical context, not a generic prompt. Use it alongside your EMR or as your EMR, on web, iOS and Android.</p>
+                <div class="hero-actions">
+                    <a href="https://www.youtube.com/watch?v=5jTJhPc-L9s" class="cta-button" data-open-video data-video-id="5jTJhPc-L9s">Mobile Demo</a>
+                    <button type="button" class="cta-button cta-outline" data-open-video>Web App Demo</button>
+                </div>
+                <div class="download-icons">
+                    <a href="https://play.google.com/store/apps/details?id=com.medicalsoftware.heartlogic" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="static/google-play-badge.svg" alt="Google Play Store"></a>
+                    <a href="https://apps.apple.com/us/app/ai-in-clinical-cardiology/id1439003144" target="_blank" rel="noopener" aria-label="Download on the Apple App Store"><img src="static/app-store-badge.svg" alt="Apple App Store"></a>
+                    <a href="https://cvdevaluator.net/" target="_blank" rel="noopener" aria-label="Open the Web Application"><img src="static/web-app-badge.png" alt="Web App"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proof strip: numbers from the published abstracts below -->
+    <div class="proof-strip">
+        <div class="container proof-grid">
+            <div class="proof-item"><strong>98.9%</strong><span>concordance with heart failure specialists<sup><a href="#ref-2019">1</a></sup></span></div>
+            <div class="proof-item"><strong>99.3%</strong><span>of recommendations rated acceptable by HF specialists<sup><a href="#ref-2019">1</a></sup></span></div>
+            <div class="proof-item"><strong>5</strong><span>peer-reviewed publications in cardiology and lipid journals</span></div>
+            <div class="proof-item"><strong>3</strong><span>platforms, one account: web, iOS and Android</span></div>
+        </div>
+    </div>
+
+    <!-- ============ FEATURE SLIDER (sliding banners) ============ -->
+    <section id="app-slides" class="banner-section" aria-label="Features">
+        <h2 class="visually-hidden">Features</h2>
+        <div class="carousel banner" data-carousel aria-roledescription="carousel" aria-label="CVDevaluator highlights">
+            <div class="slides">
+
+                <article class="slide banner-slide text-left">
+                    <img src="static/slider1.jpg?v=20261125" alt="" class="banner-img">
+                    <div class="banner-shade"></div>
+                    <div class="container banner-inner">
+                        <div class="banner-text">
+                            <p class="banner-eyebrow">Context engineering, not prompt engineering</p>
+                            <h3>Clinical AI grounded in patient-specific context and peer-reviewed logic—not from a prompt</h3>
+                            <p>Before a language model sees anything, CVDevaluator builds the clinical context: the patient's structured profile plus the logic engine's guideline-based evaluation. The model reasons inside that frame, so output stays patient-specific and hallucination stays to a minimum.</p>
+                            <a href="#grounded" class="banner-link">How grounded AI works <svg class="icon"><use href="#i-arrow"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="slide banner-slide text-right">
+                    <img src="static/slider2.jpg?v=20261125" alt="" class="banner-img" loading="lazy">
+                    <div class="banner-shade"></div>
+                    <div class="container banner-inner">
+                        <div class="banner-text">
+                            <p class="banner-eyebrow">Specialist-Level Intelligence to Frontline Medicine</p>
+                            <h3>Bridging the specialist gap by delivering an expert clinical decision support platform</h3>
+                           
+                            <p>Clinician-coded rules apply current ACC/AHA guidelines to each patient: assessment, diagnostics, treatment targets, therapeutics, ICD-10 codes and cited references. Same inputs, same answer, every time, with or without an LLM.</p>
+                            <a href="#engine" class="banner-link">Inside the logic engine <svg class="icon"><use href="#i-arrow"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="slide banner-slide text-right">
+                    <img src="static/slider3.jpg?v=20261125" alt="" class="banner-img" loading="lazy">
+                    <div class="banner-shade"></div>
+                    <div class="container banner-inner">
+                        <div class="banner-text">
+                            <p class="banner-eyebrow">Peer-reviewed and published</p>
+                            <h3>Validated against heart failure specialists</h3>
+                            <p>In 389 patients with suspected heart failure, the engine's recommendations matched HF specialists 98.9% of the time, and specialists rated 99.3% of them acceptable. Published in the <i>Journal of Cardiac Failure</i> and the <i>Journal of Clinical Lipidology</i>.</p>
+                            <a href="#articles" class="banner-link">Read the publications <svg class="icon"><use href="#i-arrow"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+            <button type="button" class="carousel-btn prev" data-prev aria-label="Previous slide">&#10094;</button>
+            <button type="button" class="carousel-btn next" data-next aria-label="Next slide">&#10095;</button>
+            <div class="carousel-dots" data-dots></div>
+        </div>
+    </section>
+
+    <!-- ============ LOGIC ENGINE ============ -->
+    <section id="engine" class="section">
+        <div class="container">
+            <p class="eyebrow">The CVDevaluator logic module</p>
+            <h2 class="section-title">Clinical reasoning you can audit</h2>
+            <p class="section-lede">The heart of CVDevaluator is not a language model. It is a guideline-based expert system, designed and coded by clinicians and refined since its first publication in 2009. It turns a patient profile into a structured, referenced evaluation that a reviewer can trace line by line.</p>
+
+            <div class="engine-grid">
+                <article class="engine-card reveal">
+                    <span class="badge-icon"><svg class="icon"><use href="#i-branch"/></svg></span>
+                    <h3>Deterministic</h3>
+                    <p>Rules, risk scores and thresholds, not probabilities. The same patient data always produces the same evaluation, so results are reproducible and reviewable.</p>
+                </article>
+                <article class="engine-card reveal">
+                    <span class="badge-icon alt"><svg class="icon"><use href="#i-book"/></svg></span>
+                    <h3>Guideline-based and referenced</h3>
+                    <p>Recommendations follow current ACC/AHA cardiovascular guidelines, and each one carries its cited source, so clinicians see the "why" behind every line.</p>
+                </article>
+                <article class="engine-card reveal">
+                    <span class="badge-icon"><svg class="icon"><use href="#i-heart"/></svg></span>
+                    <h3>Cardiovascular-centric modules</h3>
+                    <p>Heart failure, hypertension, lipids and ASCVD risk, cardiorenal syndrome and chronic kidney disease, pulmonary hypertension and related chronic disease.</p>
+                </article>
+                <article class="engine-card reveal">
+                    <span class="badge-icon alt"><svg class="icon"><use href="#i-shield"/></svg></span>
+                    <h3>Works with or without an LLM</h3>
+                    <p>The engine stands on its own. When AI is switched on, the engine's evaluation becomes the AI's ground truth instead of an afterthought.</p>
+                </article>
+            </div>
+
+            <div class="output-row">
+                <p class="output-label">Every evaluation is organized the way clinicians think:</p>
+                <ul class="output-tabs">
+                    <li>Assessment</li><li>Diagnostics</li><li>Targets</li><li>Therapeutics</li><li>ICD-10 / HCC</li><li>References</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ GROUNDED AI / CONTEXT ENGINEERING ============ -->
+    <section id="grounded" class="section section-dark">
+        <div class="container">
+            <p class="eyebrow eyebrow-light">Context engineering, not prompt engineering</p>
+            <h2 class="section-title section-title-light">Grounded AI: the model starts from evidence, not a blank prompt</h2>
+            <p class="section-lede lede-light">Prompt-only tools hand a language model a question and hope the answer is right. CVDevaluator engineers the context first. The patient's data and the logic engine's evaluation are passed to the model as structured clinical context, and the model's job is to reason, explain and write within it.</p>
+
+            <ol class="pipeline">
+                <li class="pipe-step reveal"><span class="pipe-num">1</span><svg class="icon"><use href="#i-user"/></svg><h3>Patient data</h3><p>Typed, dictated or pulled from the EMR.</p></li>
+                <li class="pipe-step reveal"><span class="pipe-num">2</span><svg class="icon"><use href="#i-branch"/></svg><h3>Logic engine</h3><p>Deterministic, guideline-based evaluation with references.</p></li>
+                <li class="pipe-step reveal"><span class="pipe-num">3</span><svg class="icon"><use href="#i-layers"/></svg><h3>Engineered context</h3><p>Structured profile + engine output, not a free-text prompt.</p></li>
+                <li class="pipe-step reveal"><span class="pipe-num">4</span><svg class="icon"><use href="#i-cpu"/></svg><h3>Grounded AI</h3><p>The LLM reasons inside that context and drafts the narrative.</p></li>
+                <li class="pipe-step reveal"><span class="pipe-num">5</span><svg class="icon"><use href="#i-stetho"/></svg><h3>Clinician decides</h3><p>Engine and AI side by side. You review, edit and sign.</p></li>
+            </ol>
+
+            <div class="grounded-split">
+                <div class="compare">
+                    <div class="compare-col compare-old reveal">
+                        <h3>Prompt-only AI</h3>
+                        <ul>
+                            <li><svg class="icon"><use href="#i-x-mark"/></svg>Free-text question in, open-ended answer out</li>
+                            <li><svg class="icon"><use href="#i-x-mark"/></svg>Generic answers that ignore comorbidities</li>
+                            <li><svg class="icon"><use href="#i-x-mark"/></svg>References can be invented or out of date</li>
+                            <li><svg class="icon"><use href="#i-x-mark"/></svg>Same question, different answer each time</li>
+                        </ul>
+                    </div>
+                    <div class="compare-col compare-new reveal">
+                        <h3>CVDevaluator grounded AI</h3>
+                        <ul>
+                            <li><svg class="icon"><use href="#i-check"/></svg>Starts from the patient's structured profile</li>
+                            <li><svg class="icon"><use href="#i-check"/></svg>Anchored to a deterministic guideline evaluation</li>
+                            <li><svg class="icon"><use href="#i-check"/></svg>References come from the engine, not the model's memory</li>
+                            <li><svg class="icon"><use href="#i-check"/></svg>Terms both sources agree on are highlighted for fast review</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <figure class="dual-card reveal" aria-label="Illustrative CVDevaluator and AI side-by-side output">
+                    <div class="dual-head">
+                        <span>Evaluation results</span>
+                        <span class="dual-tag">Illustrative, synthetic patient</span>
+                    </div>
+                    <div class="dual-cols">
+                        <div class="dual-col dual-engine">
+                            <p class="dual-title"><svg class="icon"><use href="#i-heart"/></svg><span><strong>CvD</strong>evaluator</span></p>
+                            <p class="dual-sub">Guideline logic engine</p>
+                            <ul>
+                                <li>68-year-old with <mark>hypertension</mark> and <mark>type 2 diabetes</mark></li>
+                                <li><mark>HFrEF</mark>, NYHA class II</li>
+                                <li>Target <mark>BP &lt;130/80</mark> mmHg</li>
+                                <li>Order <mark>echocardiogram</mark> and NT-proBNP</li>
+                            </ul>
+                        </div>
+                        <div class="dual-col dual-ai">
+                            <p class="dual-title"><svg class="icon"><use href="#i-cpu"/></svg><span>AI analysis</span></p>
+                            <p class="dual-sub">Grounded language model</p>
+                            <ul>
+                                <li>Older adult with <mark>hypertension</mark>, <mark>type 2 diabetes</mark> and <mark>HFrEF</mark></li>
+                                <li>Keep <mark>BP &lt;130/80</mark> mmHg</li>
+                                <li>Repeat <mark>echocardiogram</mark> to reassess LVEF</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <figcaption><mark>term</mark> found in both. Example for illustration only, not real patient data. The clinician reviews and decides.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ AGENTIC DOCUMENTATION ============ -->
+    <section id="documentation" class="section">
+        <div class="container">
+            <p class="eyebrow">Agentic AI, text and voice</p>
+            <h2 class="section-title">Speak or type. Get the documents payers ask for.</h2>
+            <p class="section-lede">Three voice steps, <strong>Start</strong>, <strong>Stop</strong> and <strong>Send to AI</strong>, turn the visit into structured documentation. Prefer to type? Text input works the same way, on web, iOS and Android.</p>
+
+            <div class="voice-steps" aria-label="Voice workflow">
+                <span class="vstep"><svg class="icon"><use href="#i-mic"/></svg>Start</span>
+                <svg class="icon vstep-arrow"><use href="#i-arrow"/></svg>
+                <span class="vstep">Stop</span>
+                <svg class="icon vstep-arrow"><use href="#i-arrow"/></svg>
+                <span class="vstep">Send to AI</span>
+                <svg class="icon vstep-arrow"><use href="#i-arrow"/></svg>
+                <span class="vstep vstep-out"><svg class="icon"><use href="#i-doc"/></svg>Structured clinical document</span>
+            </div>
+
+            <div class="doc-grid">
+                <article class="doc-card reveal">
+                    <div class="doc-body">
+                        <span class="doc-num">01</span>
+                        <h3>Precertification and prior authorization</h3>
+                        <p>Precert language drawn from the patient's history, prior therapies and guideline criteria, ready to submit.</p>
+                    </div>
+                </article>
+                <article class="doc-card reveal">
+                    <div class="doc-body">
+                        <span class="doc-num">02</span>
+                        <h3>Coding level with HCC and MEAT <span class="live-badge">Live</span></h3>
+                        <p>Each chronic condition documented with its Monitor, Evaluate, Assess and Treat evidence, with ICD-10 and HCC risk-adjustment coding that the note supports.</p>
+                    </div>
+                </article>
+                <article class="doc-card reveal">
+                    <div class="doc-body">
+                        <span class="doc-num">03</span>
+                        <h3>Medical necessity</h3>
+                        <p>A clear line from findings to guideline-based treatment, written so payers and reviewers can follow the clinical reasoning.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="meat">
+                <div class="meat-item"><b>M</b><span>Monitor</span></div>
+                <div class="meat-item"><b>E</b><span>Evaluate</span></div>
+                <div class="meat-item"><b>A</b><span>Assess</span></div>
+                <div class="meat-item"><b>T</b><span>Treat</span></div>
+                <p class="meat-note">Meaningful documentation is not wordage, it is structure. Every chronic condition, captured in MEAT format.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROBLEM & SOLUTION ============ -->
+    <section id="crisis" class="section section-alt">
+        <div class="container">
+            <p class="eyebrow">Problem and solution</p>
+            <h2 class="section-title">A system under strain, a modern solution</h2>
+            <div class="strain-grid">
+                <div class="strain reveal">
+                    <h3>Guidelines move fast</h3>
+                    <p>Cardiovascular guidelines are increasingly complex and algorithm-driven. Even experienced clinicians struggle to keep every update in view.</p>
+                </div>
+                <div class="strain reveal">
+                    <h3>Expertise is spread thin</h3>
+                    <p>Chronic disease keeps rising, especially in rural areas, and more of that care now falls to primary care and advanced practice providers.</p>
+                </div>
+                <div class="strain reveal">
+                    <h3>Payers want proof</h3>
+                    <p>Readmissions, denials and prior authorization all hinge on documentation that shows the patient's true complexity.</p>
+                </div>
+            </div>
+            <p class="feature-bar reveal">CVDevaluator brings specialist-level, guideline-based reasoning and payer-ready documentation to every visit.</p>
+        </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section id="features" class="section">
+        <div class="container">
+            <p class="eyebrow">Why CV Medical Software</p>
+            <h2 class="section-title">Built by clinicians who code</h2>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <img class="feature-image" src="static/proven.jpg" alt="" loading="lazy">
+                    <div class="feature-body">
+                        <h3>Proven with outcomes data</h3>
+                        <p>Clinically tested, peer-reviewed and published: one of few chronic disease platforms with its own concordance and outcomes studies.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal">
+                    <img class="feature-image" src="static/bureaucracy.jpg" alt="" loading="lazy">
+                    <div class="feature-body">
+                        <h3>Better documentation</h3>
+                        <p> Notes, codes, and payer documents drafted straight from the encounter—built to prove complexity and medical necessity.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal">
+                    <img class="feature-image" src="static/minimized.jpg" alt="" loading="lazy">
+                    <div class="feature-body">
+                        <h3>Fewer errors</h3>
+                        <p>Consistent, guideline-based recommendations help close care gaps, avoid costly readmissions and protect revenue.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal">
+                    <img class="feature-image" src="static/integration.jpg" alt="" loading="lazy">
+                    <div class="feature-body">
+                        <h3>Seamless integration</h3>
+                        <p>API-driven EMR integration, or the foundation for a next-generation, AI-driven EMR.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="feature-bar highlight-result reveal">End result: evidence-based care, accurate coding, fewer denials</p>
+        </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="articles" class="section section-alt">
+        <div class="container">
+            <p class="eyebrow">Peer-reviewed</p>
+            <h2 class="section-title">Published evidence</h2>
+            <p class="section-lede">The CVDevaluator engine has been studied in cardiology and lipid practice since 2009. Key findings below are taken from the published abstracts.</p>
+
+            <div class="pub-featured">
+                <article id="ref-2019" class="pub-card pub-lead reveal">
+                    <p class="pub-meta"><span class="pub-journal">Journal of Cardiac Failure</span> · 2019 · Vol 25, Issue 8 Suppl, S120–S121</p>
+                    <h3>A Novel Clinical Decision Support System for Diagnosis and Treatment of Heart Failure: Concordance with Expert Decision</h3>
+                    <p class="pub-authors">Baykal D, Malisanovic G, Raval N</p>
+                    <div class="pub-stats">
+                        <div><strong>389</strong><span>patients with suspected HF</span></div>
+                        <div><strong>98.9%</strong><span>concordance with HF specialists</span></div>
+                        <div><strong>99.3%</strong><span>recommendations rated acceptable</span></div>
+                        <div><strong>69.7%</strong><span>concordance with front-line providers' actual decisions</span></div>
+                    </div>
+                    <p>Most gaps with front-line providers involved adopting new therapies, dose advancement, new-onset HF workup and LVAD referral. The system also produced automated ICD-10 coding in order of relevance.</p>
+                    <a href="https://www.sciencedirect.com/science/article/abs/pii/S1071916419311170" target="_blank" rel="noopener" class="pub-link">Read the abstract <svg class="icon"><use href="#i-ext"/></svg></a>
+                </article>
+
+                <article class="pub-card pub-lead reveal">
+                    <p class="pub-meta"><span class="pub-journal">Journal of Cardiac Failure</span> · 2023 · Vol 29, Issue 4, p. 594</p>
+                    <h3>Utilization of a Clinical Decision Support System for Classification and Management of Cardiorenal Syndrome</h3>
+                    <p class="pub-authors">Baykal D, Malisanovic G</p>
+                    <div class="pub-stats">
+                        <div><strong>100</strong><span>patients hospitalized with decompensated HF</span></div>
+                        <div><strong>98%</strong><span>of CVDevaluator suggestions accepted by HF specialists</span></div>
+                        <div><strong>92%</strong><span>accepted by nephrologists</span></div>
+                        <div><strong>36%</strong><span>of patients had loop-diuretic plans reconsidered after classification</span></div>
+                    </div>
+                    <p>Providers classified cardiorenal syndrome in 2 of 44 patients in whom they considered it; CVDevaluator suggested and classified it in 97 of 100.</p>
+                    <a href="https://www.sciencedirect.com/science/article/abs/pii/S1071916422008521" target="_blank" rel="noopener" class="pub-link">Read the abstract <svg class="icon"><use href="#i-ext"/></svg></a>
+                </article>
+            </div>
+
+            <div class="articles-grid">
+                <a href="https://www.lipidjournal.com/article/S1933-2874(12)00114-6/fulltext" target="_blank" rel="noopener" class="article-item reveal">
+                    <span class="article-journal">Journal of Clinical Lipidology · 2012</span>
+                    <h3>Utility of a Novel Lipid and Hypertension Management Software Leading to Improved Outcomes</h3>
+                    <span class="article-ref">Vol 6, Issue 3, p. 264</span>
+                </a>
+                <a href="https://www.lipidjournal.com/article/S1933-2874(10)00163-7/fulltext" target="_blank" rel="noopener" class="article-item reveal">
+                    <span class="article-journal">Journal of Clinical Lipidology · 2010</span>
+                    <h3>Long-Term Outcomes from the Utilization of a Novel Web-Based Lipid Management Software in a Single Specialty Cardiology Practice</h3>
+                    <span class="article-ref">Vol 4, Issue 3, pp. 225–226</span>
+                </a>
+                <a href="https://www.lipidjournal.com/article/S1933-2874(09)00166-4/fulltext" target="_blank" rel="noopener" class="article-item reveal">
+                    <span class="article-journal">Journal of Clinical Lipidology · 2009</span>
+                    <h3>Novel Web-Based Lipid Management Software and its Utility in the Lipid Clinic</h3>
+                    <span class="article-ref">Vol 3, Issue 3, pp. 218–219</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <p class="eyebrow">From clinicians</p>
+            <h2 class="section-title">What physicians and nurse practitioners say</h2>
+            <div class="carousel testimonial-slideshow" data-carousel aria-roledescription="carousel" aria-label="Testimonials">
+                <div class="slides">
+                    <figure class="slide slide-content">
+                        <blockquote>"Fantastic clinical decision support tool, constant reminder of guidelines, well received by NPs in evaluating the patients in cardiac clinic. Very helpful in validating the accuracy of NPs clinical note and coding."</blockquote>
+                        <figcaption class="author">Byron Williams Jr, MD</figcaption>
+                    </figure>
+                    <figure class="slide slide-content">
+                        <blockquote>"I think this software has the ability to be very useful in risk stratification and disease management as it relates to Heart Failure and Cardiovascular Disease."</blockquote>
+                        <figcaption class="author">Kelly C. McCants, MD</figcaption>
+                    </figure>
+                    <!-- TODO (pending from Demir): confirm Kimberly Vessels approves continued use of this quote -->
+                    <figure class="slide slide-content">
+                        <blockquote>"I have used Dr. Baykal’s software and believe it to be educational and user friendly. It is very useful in a clinical setting."</blockquote>
+                        <figcaption class="author">Kimberly Vessels, APRN</figcaption>
+                    </figure>
+                    <figure class="slide slide-content">
+                        <blockquote>"CV medical software has created a decision support software that allows a practitioner to have working access to heart failure guidelines truly at a point of care level. As providers, this application allows us to optimize goal-directed HF therapy in a fast way."</blockquote>
+                        <figcaption class="author">Nirav Y. Raval, MD, FACC</figcaption>
+                    </figure>
+                </div>
+                <button type="button" class="carousel-btn prev" data-prev aria-label="Previous testimonial">&#10094;</button>
+                <button type="button" class="carousel-btn next" data-next aria-label="Next testimonial">&#10095;</button>
+                <div class="carousel-dots" data-dots></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="about section section-alt">
+        <div class="container">
+            <p class="eyebrow">About us</p>
+            <h2 class="section-title">CV Medical Software</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>What is CVDevaluator</h3>
+                    <p>CVDevaluator is a clinical decision support platform for cardiovascular and chronic disease. A deterministic, clinician-coded logic engine evaluates each patient against current guidelines; context-engineered AI then reasons from that grounded evaluation to explain, document and code. Clinically tested and published, it supports better outcomes while reducing administrative burden through agentic documentation and HCC coding with MEAT.</p>
+                </div>
+                <div class="about-text">
+                    <h3>Our mission</h3>
+                    <p>We create software solutions to address the growing challenges of bureaucracy and inefficiency in healthcare. Our goal is to empower healthcare professionals with AI-powered decision support that delivers evidence-based, guideline-driven care at the point of need. By embedding clinical intelligence directly into workflows, our platform enhances outcomes, reduces administrative burden, increases efficiency, and ensures accurate documentation and coding. Our vision is the next-generation EMR: advancing public health and controlling the rising costs of chronic disease care.</p>
+                </div>
+            </div>
+            <p class="audience">Designed for <span>primary care</span><span>rural clinics</span><span>NP/PA-led practices</span><span>cardiology service lines</span><span>health systems</span></p>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT / DEMO ============ -->
+    <section id="contact" class="demo-band">
+        <div class="container demo-inner">
+            <h2>See CVDevaluator with your own cases</h2>
+            <p>A 30-minute walkthrough for physicians, practice administrators, coders and health-system teams.</p>
+            <div class="hero-actions">
+                <!-- TODO (pending from Demir): replace mailto with the demo request form URL -->
+                <a href="mailto:info@cvmedicalsoftware.com?subject=CVDevaluator%20demo%20request" class="cta-button cta-light">Request a Demo</a>
+                <button type="button" class="cta-button cta-outline" data-open-video>Watch Demo Video</button>
+            </div>
+            <div class="contact-info">
+                
+                <a class="contact-item" href="mailto:info@cvmedicalsoftware.com"><svg class="icon"><use href="#i-mail"/></svg><span>info@cvmedicalsoftware.com</span></a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <img src="static/logo.png" alt="CV Medical Software" class="footer-logo" width="150" height="40">
+            <div class="social-icons">
+                <a href="https://www.facebook.com/cvmedicalsoftware" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a>
+                <a href="https://www.linkedin.com/company/cv-medical-software" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+                <a href="https://www.twitter.com/cvmedsoftware" target="_blank" rel="noopener" aria-label="X"><svg class="icon"><use href="#i-x"/></svg></a>
+            </div>
+            <!-- TODO (pending from Demir): add Privacy Policy and Terms of Use pages, then link them here -->
+            <p class="footer-links"><a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a></p>
+            <p class="disclaimer">CVDevaluator provides clinical decision support. It does not replace clinical judgment; the treating clinician makes all care decisions.</p>
+            <p>© 2026 CV Medical Software. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-label="Demo video" hidden>
+        <div class="modal-content">
+            <button type="button" class="close-button" data-close-video aria-label="Close video">&times;</button>
+            <iframe id="demoVideoPlayer" title="CVDevaluator demo video" src="about:blank" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="script.js?v=20261125" defer></script>
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Medical Software - Medical Software Solutions</title>
+    <link rel="icon" type="image/png" href="static/icon.png">
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+
+    <section id="home" class="hero">
+		
+		<header id="main-header">
+			
+		<div id="top-header">
+			<div class="container top-header-container">
+				<div class="top-left">
+					<a href="mailto:info@cvmedicalsoftware.com" class="social-icon"><i class="fa-solid fa-envelope"></i> info@cvmedicalsoftware.com</a>
+					<a href="https://www.facebook.com/cvmedicalsoftware" target="_blank" aria-label="Facebook" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+					<a href="https://www.linkedin.com/company/cv-medical-software" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+					<a href="https://www.twitter.com/cvmedsoftware" target="_blank" aria-label="X" class="social-icon"><i class="fab fa-twitter"></i></a>
+				</div>
+				<div class="top-right">
+					<a href="https://cvdevaluator.net/login" class="login-link">Log In</a>
+				</div>
+			</div>
+		</div>
+		
+		<div class="nav-bar">	
+        <nav class="container">
+            <a href="#" class="logo"><img src="static/logo.png" alt="CV Medical Logo Icon" class="logo-icon"> </a>
+            <div class="menu-toggle">
+				<span class="bar"></span>
+				<span class="bar"></span>
+				<span class="bar"></span>
+			</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#app-slides">Features</a></li>
+                <li><a href="#crisis">Problem & Solution</a></li>
+                <li><a href="#features">Why Us?</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#articles">Publications</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+		
+		<video autoplay muted loop id="hero-video">
+			<source src="static/homepage.mp4" type="video/mp4">
+			Your browser does not support the video tag.
+		</video>
+		<div class="container">
+			<div class="hero-content">
+				<h3>Revolutionary Software Solutions for Cardiovascular and Chronic Disease Management</h3>
+				
+				<p>A cloud based cardiovascular centric chronic disease management platform powered by artificial intelligence</p>
+				<img src="static/cvd-evaluator-white.png" alt="CVDEvaluator Logo" class="hero-logo">
+				
+				<a href="#" class="cta-button demo-button" onclick="openVideoModal()">Watch Demo Video</a>
+				
+				<div class="download-icons">
+					<a href="https://play.google.com/store/apps/details?id=com.medicalsoftware.heartlogic" target="_blank" aria-label="Google Play Store">
+						<img src="static/google-play-badge.svg" alt="Google Play Store">
+					</a>
+					<a href="https://apps.apple.com/us/app/ai-in-clinical-cardiology/id1439003144" target="_blank" aria-label="Apple App Store">
+						<img src="static/app-store-badge.svg" alt="Apple App Store">
+					</a>
+					<a href="https://cvdevaluator.net/" target="_blank" aria-label="Web Application">
+						<img src="static/web-app-badge.png" alt="Web App">
+					</a>
+				</div>
+				
+			</div>
+			<div id="videoModal" class="modal">
+				<div class="modal-content">
+					<span class="close-button" onclick="closeVideoModal()">&times;</span>
+					<iframe id="demoVideoPlayer" width="800" height="450" src="" frameborder="0" allowfullscreen></iframe>
+				</div>
+			</div>
+		</div>
+	</section>
+   
+   <section id="app-slides" class="app-slideshow">
+    <div class="container">
+        <!-- <h2 class="section-title">Highlights of Our Application</h2> -->
+        <div class="slideshow-container features-slideshow">
+
+			<div class="mySlides-app fade-app">
+                <img src="static/user_friendly.jpg" alt="s1" class="slide-image">
+                <div class="text-overlay">
+                    <h3>AI-Powered User-Friendly Design</h3>
+                    <p>An Agentic AI-powered, voice activated user interface with intuitive navigation, designed for every healthcare provider</p>
+                </div>
+            </div>
+
+            <div class="mySlides-app fade-app">
+                <img src="static/slider1.jpg" alt="s2" class="slide-image">
+                <div class="text-overlay">
+                    <h3>AI-Powered Clinical Decision Support</h3>
+                    <p>Exquisite LLM prompting combined with clinician designed logic modules to deliver safe, guideline-driven outputs for every patient profile at the point of care</p>
+                </div>
+            </div>
+
+            <div class="mySlides-app fade-app">
+                <img src="static/evidence.jpg" alt="s3" class="slide-image">
+                <div class="text-overlay">
+                    <h3>Evidence-Based Practice of Medicine</h3>
+                    <p>Chronic Disease Software clinically proven to lead to improved patient outcomes.</p>
+                    <a href="https://www.lipidjournal.com/article/S1933-2874(12)00114-6/abstract" target="_blank" class="proven-link">
+						<br><i>Journal of Clinical Lipidology</i>
+					</a><span> & </span>
+					<a href="https://www.sciencedirect.com/science/article/pii/S1071916422008521" target="_blank" class="proven-link">
+						<i>Journal of Cardiac Failure</i>
+					</a>
+                </div>
+            </div>
+
+            <div class="mySlides-app fade-app">
+                <img src="static/doc_code.jpg" alt="s4" class="slide-image">
+                <div class="text-overlay">
+                    <h3>Clinical Documentation and Coding</h3>
+                    <p>Maximized reimbursement and minimized denials with optimized ICD-10, HCC coding, automated Risk Adjustment Factor scoring and documentation precisely reflecting patient complexity</p>
+                </div>
+            </div>
+
+            <div class="mySlides-app fade-app">
+                <img src="static/slider5.jpg" alt="s5" class="slide-image">
+                <div class="text-overlay">
+                    <h3>Integrated Mobile &amp; Desktop Apps</h3>
+                    <p>Synchronized web and mobile platforms drive seamless adoption, enabling scalable deployment and consistent access across entire health system</p>
+                </div>
+            </div>
+            
+            <a class="prev-app" onclick="plusSlidesApp(-1)">❮</a>
+            <a class="next-app" onclick="plusSlidesApp(1)">❯</a>
+        </div>
+        <br>
+        <div style="text-align:center">
+            <span class="dot-app" onclick="currentSlideApp(1)"></span>
+            <span class="dot-app" onclick="currentSlideApp(2)"></span>
+            <span class="dot-app" onclick="currentSlideApp(3)"></span>
+            <span class="dot-app" onclick="currentSlideApp(4)"></span>
+            <span class="dot-app active-app" onclick="currentSlideApp(5)"></span>
+        </div>
+    </div>
+</section>
+
+<section id="crisis" class="crisis">
+  <div class="container">
+    <h3 class="section-title">A System Under Strain - A Modern Solution </h3>
+    <div class="crisis-text">
+      
+      <h4>Scope of the Problem</h4>
+		<p></p>
+		Healthcare facilities face daily challenges in delivering high-quality care for patients with cardiovascular disease. Guidelines and medical literature evolve rapidly, making it difficult for providers to stay current. Even the most experienced professionals struggle to keep pace with increasingly complex, algorithm-driven updates to cardiovascular care.
+		<p></p>
+		At the same time, the burden of chronic disease continues to rise — particularly in rural areas — while much of that care is shifting to midlevel providers. This reduces access to the specialized expertise required to manage complex conditions effectively.
+		<p></p>
+		The result: higher rates of heart failure readmissions, increased scrutiny from insurers, reduced reimbursements, and mounting strain across the healthcare system.
+		<p></p>
+		A modern, reliable platform for managing cardiovascular and related chronic diseases — including chronic kidney disease and pulmonary hypertension — provides health systems with a path to better outcomes, streamlined workflows, and stronger financial performance.
+		<p></p>
+		The synchronized web and mobile-based CVD Evaluator Clinical Decision Support System delivers a unique solution unmatched by any other software.
+      <br>
+      <h4>Why CVDevalutor</h4>
+      <p>
+        Web and app-based CVD Evaluator and Heart Failure clinical decision support systems offer unique solution. The synchronized mobile and desktop applications do what no other software can claim. Powered by artificial intelligence, CVD Evaluator is clinically proven to lead to improved outcomes by providing clinical decision support based on the latest guidelines and clinical data.
+      </p>
+      <p>
+        Designed, developed by the clinicians capable of programming, it is made user friendly and fluent, appealing to all practitioners.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose CV Medical Software?</h2>
+            <div class="features-grid">
+                <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+				  <div class="feature-image" style="background-image: url(static/proven.jpg);"></div>
+				  <div class="feature-body">
+					<h4>Proven with Outcomes Data</h4>
+					<p>
+					  Clinically tested, peer-reviewed, and published — CVDevaluator is the only chronic disease 
+					  management software proven to deliver better outcomes and measurable value.
+					</p>
+				  </div>
+				</div>
+                <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                  <div class="feature-image" style="background-image: url(static/bureaucracy.jpg);"></div>    
+                  <div class="feature-body">
+                    <h4>Less Bureaucracy</h4>
+                    <p>CVDevaluator streamlines documentation with precise ICD and optimized HCC coding. 
+                    Meaningful documentation isn’t wordage, but structure: each chronic condition captured in MEAT format — Monitor, Evaluate, Assess, Treat.
+                    </p>
+                  </div>
+                </div>
+                <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                  <div class="feature-image" style="background-image: url(static/minimized.jpg);"></div>    
+                  <div class="feature-body">
+                    <h4>Minimized Errors</h4>
+                    <p>By automating evidence-based decision support, CVDevaluator lowers clinical error rates — reducing liability, 
+                    avoiding costly readmissions, and protecting revenue streams.
+                    </p>
+                  </div>  
+                </div>
+                <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                  <div class="feature-image" style="background-image: url(static/integration.jpg);"></div>    
+                  <div class="feature-body">
+                    <h4>Seamless Integration</h4>
+                    <p>Easily integrates with your existing Electronic Medical Record (EMR) system — 
+                    or serves as the foundation for building a next-generation, AI-driven EMR.
+                    </p>
+                  </div>
+                </div>
+            </div>
+            <div class="feature-bar highlight-result" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+				<h2 style="color: #333">End Result: Evidence-Based Care, Maximized Revenue, Minimal Denials</h2>
+			</div>
+            
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="slideshow-container">
+
+                <div class="mySlides fade" style="display: none;">
+                    <div class="slide-content">
+                        <blockquote>"Fantastic clinical decision support tool, constant reminder of guidelines, well received by NPs in evaluating the patients in cardiac clinic. Very helpful in validating the accuracy of NPs clinical note and coding."</blockquote>
+                        <p class="author">- Byron Williams Jr, MD</p>
+                    </div>
+                </div>
+
+                <div class="mySlides fade" style="display: block;">
+                    <div class="slide-content">
+                        <blockquote>"I think this software has the ability to be very useful in risk stratification and disease management as it relates to Heart Failure and Cardiovascular Disease."</blockquote>
+                        <p class="author">- Kelly C. McCants, MD</p>
+                    </div>
+                </div>
+
+                <div class="mySlides fade" style="display: none;">
+                    <div class="slide-content">
+                        <blockquote>"I have used Dr. Baykal’s software and believe it to be educational and user friendly. It is very useful in a clinical setting."</blockquote>
+                        <p class="author">- Kimberly Vessels, APRN</p>
+                    </div>
+                </div>
+				<div class="mySlides fade" style="display: none;">
+                    <div class="slide-content">
+                        <blockquote>"CV medical software has created a decision support software that allows a practitioner to have working access to heart failure guidelines truly at a point of care level. As providers, this application allows us to optimize goal-directed HF therapy in a fast way."</blockquote>
+                        <p class="author">- Nirav Y. Raval, MD, FACC</p>
+                    </div>
+                </div>
+                
+                <a class="prev" onclick="plusSlides(-1)">❮</a>
+                <a class="next" onclick="plusSlides(1)">❯</a>
+            </div>
+            <br>
+
+            <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot active" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="articles" class="articles">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            <div class="articles-grid">
+                <a href="https://www.sciencedirect.com/science/article/abs/pii/S1071916422008521" class="article-item">
+					<h4>Utilization Of A Clinical Decision Support System For Classification And Management Of Cardiorenal Syndrome</h4>
+                </a>
+                <a href="https://www.sciencedirect.com/science/article/abs/pii/S1071916419311170" class="article-item">
+                    <h4>A Novel Clinical Decision Support System for Diagnosis and Treatment of Heart Failure</h4>
+                </a>
+                 <a href="http://www.lipidjournal.com/article/S1933-2874%2812%2900114-6/fulltext" class="article-item">
+                    <h4>Utility for Lipid and Hypertension Management</h4>
+                </a>
+                <a href="http://www.lipidjournal.com/article/S1933-2874%2810%2900163-7/fulltext" class="article-item">
+                    <h4>Web-Based Lipid Management System</h4>
+                </a>
+                <a href="http://www.lipidjournal.com/article/S1933-2874%2809%2900166-4/fulltext" class="article-item">
+                    <h4>Lipid Management Software</h4>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+				<h4>What is CVDevaluator</h4>
+                CVDevaluator is an AI-powered clinical decision support system that combines LLM reasoning with clinician-designed logic modules 
+                to deliver patient-specific, guideline-aligned recommendations — complete with cited references. Clinically tested and published, 
+                it improves outcomes while reducing administrative burden through automated documentation and optimized coding. 
+                The result: safer care, greater efficiency, and more time for providers to focus on patients.
+                </div>
+                <div class="about-text">
+				<h4>CVMedical Software Mission Statement</h4>
+				We create software solutions to address the growing challenges of bureaucracy and inefficiency in healthcare. 
+				Our goal is to empower healthcare professionals with AI-powered decision support that delivers evidence-based, 
+				guideline-driven care at the point of need. By embedding clinical intelligence directly into workflows, 
+				our platform enhances outcomes, reduces administrative burden, increases efficiency, and ensures accurate documentation and coding. 
+				Our vision is the next-generation EMR — advancing public health and controlling the rising costs of chronic disease care.
+				</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+		<div class="container">
+			<h2 class="section-title">GET IN TOUCH</h2>
+			
+			<div class="contact-container">
+				<!-- Sol Kolon: İletişim Bilgileri -->
+				<div class="contact-info" style="margin-top: 0;">
+					<div class="contact-item">
+						<i class="fas fa-phone-alt"></i>
+						<a href="tel:404-819-2784">404-819-2784</a>
+					</div>
+					<div class="contact-item">
+						<i class="fas fa-envelope"></i>
+						<a href="mailto:info@cvmedicalsoftware.com">info@cvmedicalsoftware.com</a>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+    <footer>
+        <div class="container">
+			<div class="social-icons">
+				<a href="https://www.facebook.com/cvmedicalsoftware" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+				<a href="https://www.linkedin.com/company/cv-medical-software" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+				<a href="https://www.twitter.com/cvmedsoftware" target="_blank" aria-label="X"><i class="fab fa-twitter"></i></a>
+			</div>
+            <p>© 2026 CV Medical Software. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+	<!-- FIREBASE MISAFIR MESAJ SCRIPT -->
+	<script type="module" src="firebase-form.js"></script>
+
+</body></html>
